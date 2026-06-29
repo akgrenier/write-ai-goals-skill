@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write AI Goals"
+  short_description: "Draft standalone Codex or Agent AI goals"
+  default_prompt: "Use $write-ai-goals to turn this project task into a standalone Codex /goal prompt."
